@@ -1,0 +1,9 @@
+Folio: 1
+Nombre: luis
+Apellidos: matus
+Edad: 12 anios
+Estatura: 134.0
+Telefono: 961
+Genero: Hombre
+Fecha/Hora: 06/09/2025 21:57:48
+
